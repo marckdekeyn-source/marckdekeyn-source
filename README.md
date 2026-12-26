@@ -7,7 +7,7 @@
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=28&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=620&height=60&lines=Markus+Kapitan+De+Ornay;Cybersecurity+Student;Web+Penetration+Tester;Digital+Forensics+%26+Bug+Hunter" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=28&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=620&height=60&lines=Mark;Cybersecurity+Student;Web+Penetration+Tester;Digital+Forensics+%26+Bug+Hunter" alt="Typing SVG" />
 </h1>
 
 <p align="center">
